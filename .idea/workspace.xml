@@ -4,41 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bc646a76-f097-4895-9f8b-92dc7f5f715d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Crop_Disease_System.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/api/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/services/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/services/location_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/services/ml_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/datasets/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/datasets/crop_knowledge_base.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/prepare_datsets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/models/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/models/cnn_architecture.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/preprocessing/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/preprocessing/image_processor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/training/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ml/training/train_models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/run.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/copy_rice_subset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/prepare_all_datsets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_api.py" afterDir="false" />
-    </list>
+    <list default="true" id="bc646a76-f097-4895-9f8b-92dc7f5f715d" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -81,7 +47,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "main"
   }
 }]]></component>
   <component name="RunManager" selected="Python.run">
